@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Weather",
+  "description": "Responsive weather intelligence dashboard with live Open-Meteo forecasts, 7-day temperature trends, and daily planning guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
